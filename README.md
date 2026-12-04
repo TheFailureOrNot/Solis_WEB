@@ -7,6 +7,8 @@ a searchable lexicon, pronunciation guidance, and a field guide.
 
 The React/Vite website is in [`website/`](website/). To run it locally:
 
+Live site: <https://thefailureornot.github.io/Solis_WEB/>
+
 ```sh
 cd website
 npm ci
